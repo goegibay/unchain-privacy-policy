@@ -4,7 +4,7 @@ title: UNCHAIN Support / 使用支援
 
 # UNCHAIN 使用支援
 
-最後更新日期：2026-10-25
+最後更新日期：2026-12-30
 
 需要協助、想回報問題，或對隱私與資料處理有疑問時，請寄信至：
 
@@ -21,7 +21,7 @@ title: UNCHAIN Support / 使用支援
 
 ## iOS 資料處理
 
-iOS 版不需要帳號，提供免費的每日行動、簽到與本機反思功能，沒有廣告；您可選擇透過 App Store 訂閱 Unchain Core。訂閱由 Apple 處理付款，RevenueCat 協助驗購與啟用權益。您可在 Apple 帳號的訂閱設定管理或取消訂閱。在 App「我的 → 資料控制」可匯出或清除本機資料；清除資料或刪除 App 不會自動取消訂閱。
+iOS 版不需要帳號，提供時間安排、專注計時、每日行動、課程與本機反思功能，沒有廣告；您可選擇透過 App Store 訂閱 Unchain Core。訂閱由 Apple 處理付款，RevenueCat 協助驗購與啟用權益。您可在 Apple 帳號的訂閱設定管理或取消訂閱。在 App「我的 → 資料控制」可匯出或清除本機資料；清除資料或刪除 App 不會自動取消訂閱。
 
 ## 帳號與資料刪除申請
 
@@ -33,7 +33,7 @@ Android 使用者可從 App 的帳號刪除流程提出要求。採用「資料�
 
 # UNCHAIN Support
 
-Last updated: 2026-10-25
+Last updated: 2026-12-30
 
 For help, bug reports, or questions about privacy and data handling, email:
 
@@ -50,7 +50,7 @@ We will never ask for your password, Apple Account password, or Google Account p
 
 ## iOS Data Handling
 
-The iOS edition requires no account and offers free daily actions, check-ins and on-device reflection without ads. You may subscribe to Unchain Core through the App Store. Apple handles subscription payments; RevenueCat helps validate purchases and enable access. Manage or cancel subscriptions in your Apple account’s subscription settings. Export or erase local data in Profile > Data controls. Erasing data or deleting the App does not automatically cancel a subscription.
+The iOS edition requires no account and offers time planning, a focus timer, daily actions, lessons and on-device reflection without ads. You may subscribe to Unchain Core through the App Store. Apple handles subscription payments; RevenueCat helps validate purchases and enable access. Manage or cancel subscriptions in your Apple account’s subscription settings. Export or erase local data in Profile > Data controls. Erasing data or deleting the App does not automatically cancel a subscription.
 
 ## Account and data deletion requests
 
